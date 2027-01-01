@@ -51,7 +51,7 @@ jobs:
       # Builds the MSI + NSIS installers, signs the update files with the private key,
       # creates the release and uploads latest.json, which installed copies of Fyn
       # read from releases/latest/download/latest.json to find updates.
-      - uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # v1.0.0
+      - uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # v1.0.1
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
